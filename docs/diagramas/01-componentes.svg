@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1060" viewBox="0 0 1500 1060">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L11,6 L1,11" fill="none" stroke="#111111" stroke-width="1.4"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1.5 L11,6 L1,10.5 Z" fill="#111111"/></marker>
+<marker id="hollow" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L15,8 L1,15 Z" fill="#fff" stroke="#111111" stroke-width="1.3"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#111111"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="80" cy="72" r="12" fill="#fff" stroke="#111111" stroke-width="1.5"/>
+<polyline points="80,84 80,118" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polyline points="58,96 102,96" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polyline points="60,146 80,118 100,146" fill="none" stroke="#111111" stroke-width="1.5"/>
+<text x="80.0" y="166.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#111111">Usuario</text>
+<rect x="170" y="50" width="1300" height="160" fill="none" stroke="#111111" stroke-width="2"/>
+<path d="M170,50 V20 H535.4 V50" fill="#fff" stroke="#111111" stroke-width="2"/>
+<text x="182.0" y="41.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="16" font-weight="bold" text-anchor="start" fill="#111111">«subsistema» A. Cliente web (navegador)</text>
+<path d="M230,75 H464 L480,91 V170 H230 Z" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<path d="M464,75 V91 H480" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="355.0" y="107.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«artifact»</text>
+<text x="355.0" y="126.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">index.html</text>
+<text x="355.0" y="145.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">inicio de sesión con GitHub</text>
+<path d="M600,75 H884 L900,91 V170 H600 Z" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<path d="M884,75 V91 H900" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="750.0" y="107.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«artifact»</text>
+<text x="750.0" y="126.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">bike.html + funciones.js</text>
+<text x="750.0" y="145.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">panel CRUD (jQuery + AJAX)</text>
+<path d="M1060,75 H1384 L1400,91 V170 H1060 Z" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<path d="M1384,75 V91 H1400" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="1230.0" y="107.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«library»</text>
+<text x="1230.0" y="126.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Bootstrap 5 · jQuery 3.6</text>
+<text x="1230.0" y="145.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">WebJars y CDN</text>
+<polyline points="900,122 1060,122" fill="none" stroke="#111111" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="980.0" y="114.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#111111">«use»</text>
+<polyline points="118,118 230,118" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<text x="176.0" y="110.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">navega</text>
+<rect x="170" y="300" width="1300" height="580" fill="none" stroke="#111111" stroke-width="2"/>
+<path d="M170,300 V270 H759.0 V300" fill="#fff" stroke="#111111" stroke-width="2"/>
+<text x="182.0" y="291.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="16" font-weight="bold" text-anchor="start" fill="#111111">«subsistema» B. Servidor Spring Boot (BikeApplication, puerto 81)</text>
+<rect x="195" y="320" width="250" height="530" rx="0" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="207.0" y="342.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#111111">1. Seguridad</text>
+<rect x="470" y="320" width="265" height="530" rx="0" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="482.0" y="342.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#111111">2. Presentación (controller)</text>
+<rect x="760" y="320" width="240" height="530" rx="0" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="772.0" y="342.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#111111">3. Negocio (service)</text>
+<rect x="1025" y="320" width="420" height="530" rx="0" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="1037.0" y="342.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#111111">4. Acceso a datos (repository)</text>
+<rect x="215" y="390" width="210" height="86" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<rect x="399" y="398" width="16" height="20" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="395" y="402" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="395" y="410" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<text x="320.0" y="408.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="320.0" y="427.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">SecurityAdapter</text>
+<text x="320.0" y="446.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">Spring Security</text>
+<text x="320.0" y="465.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">+ oauth2Login</text>
+<rect x="215" y="590" width="210" height="76" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<rect x="399" y="598" width="16" height="20" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="395" y="602" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="395" y="610" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<text x="320.0" y="613.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="320.0" y="632.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">ControllerUser</text>
+<text x="320.0" y="651.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">GET /user</text>
+<rect x="490" y="370" width="225" height="62" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<rect x="689" y="378" width="16" height="20" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="685" y="382" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="685" y="390" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<text x="602.5" y="395.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="602.5" y="414.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">ControllerCategory</text>
+<rect x="780" y="370" width="200" height="62" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<rect x="954" y="378" width="16" height="20" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="950" y="382" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="950" y="390" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<text x="880.0" y="395.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="880.0" y="414.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">ServiceCategory</text>
+<rect x="1045" y="370" width="205" height="62" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<rect x="1224" y="378" width="16" height="20" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="1220" y="382" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="1220" y="390" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<text x="1147.5" y="395.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="1147.5" y="414.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">RepositoryCategory</text>
+<polyline points="715,401 780,401" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<polyline points="980,401 1045,401" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<polyline points="1250,401 1285,401" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<rect x="490" y="460" width="225" height="62" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<rect x="689" y="468" width="16" height="20" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="685" y="472" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="685" y="480" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<text x="602.5" y="485.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="602.5" y="504.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">ControllerBike</text>
+<rect x="780" y="460" width="200" height="62" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<rect x="954" y="468" width="16" height="20" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="950" y="472" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="950" y="480" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<text x="880.0" y="485.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="880.0" y="504.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">ServiceBike</text>
+<rect x="1045" y="460" width="205" height="62" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<rect x="1224" y="468" width="16" height="20" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="1220" y="472" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="1220" y="480" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<text x="1147.5" y="485.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="1147.5" y="504.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">RepositoryBike</text>
+<polyline points="715,491 780,491" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<polyline points="980,491 1045,491" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<polyline points="1250,491 1285,491" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<rect x="490" y="550" width="225" height="62" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<rect x="689" y="558" width="16" height="20" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="685" y="562" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="685" y="570" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<text x="602.5" y="575.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="602.5" y="594.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">ControllerClient</text>
+<rect x="780" y="550" width="200" height="62" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<rect x="954" y="558" width="16" height="20" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="950" y="562" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="950" y="570" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<text x="880.0" y="575.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="880.0" y="594.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">ServiceClient</text>
+<rect x="1045" y="550" width="205" height="62" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<rect x="1224" y="558" width="16" height="20" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="1220" y="562" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="1220" y="570" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<text x="1147.5" y="575.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="1147.5" y="594.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">RepositoryClient</text>
+<polyline points="715,581 780,581" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<polyline points="980,581 1045,581" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<polyline points="1250,581 1285,581" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<rect x="490" y="640" width="225" height="62" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<rect x="689" y="648" width="16" height="20" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="685" y="652" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="685" y="660" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<text x="602.5" y="665.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="602.5" y="684.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">ControllerMessage</text>
+<rect x="780" y="640" width="200" height="62" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<rect x="954" y="648" width="16" height="20" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="950" y="652" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="950" y="660" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<text x="880.0" y="665.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="880.0" y="684.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">ServiceMessage</text>
+<rect x="1045" y="640" width="205" height="62" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<rect x="1224" y="648" width="16" height="20" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="1220" y="652" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="1220" y="660" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<text x="1147.5" y="665.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="1147.5" y="684.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">RepositoryMessage</text>
+<polyline points="715,671 780,671" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<polyline points="980,671 1045,671" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<polyline points="1250,671 1285,671" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<rect x="490" y="730" width="225" height="62" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<rect x="689" y="738" width="16" height="20" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="685" y="742" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="685" y="750" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<text x="602.5" y="755.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="602.5" y="774.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">ControllerReservation</text>
+<rect x="780" y="730" width="200" height="62" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<rect x="954" y="738" width="16" height="20" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="950" y="742" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="950" y="750" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<text x="880.0" y="755.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="880.0" y="774.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">ServiceReservation</text>
+<rect x="1045" y="730" width="205" height="62" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<rect x="1224" y="738" width="16" height="20" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="1220" y="742" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="1220" y="750" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<text x="1147.5" y="755.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="1147.5" y="774.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">RepositoryReservation</text>
+<polyline points="715,761 780,761" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<polyline points="980,761 1045,761" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<polyline points="1250,761 1285,761" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<rect x="1285" y="370" width="145" height="422" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<rect x="1404" y="378" width="16" height="20" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="1400" y="382" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<rect x="1400" y="390" width="8" height="4" fill="#fff" stroke="#111111" stroke-width="1.1"/>
+<text x="1357.5" y="528.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«framework»</text>
+<text x="1357.5" y="547.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Spring Data</text>
+<text x="1357.5" y="566.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">JPA</text>
+<text x="1357.5" y="585.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">CrudRepository</text>
+<text x="1357.5" y="604.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">&lt;T, ID&gt;</text>
+<text x="1357.5" y="623.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111"></text>
+<text x="1357.5" y="642.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">Hibernate</text>
+<polyline points="300,170 300,390" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<rect x="303.0" y="238.5" width="66.8" height="17.5" fill="#fff"/>
+<text x="306.0" y="250.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">GET /user</text>
+<rect x="303.0" y="256.5" width="73.5" height="17.5" fill="#fff"/>
+<text x="306.0" y="268.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">/oauth2/**</text>
+<polyline points="750,170 750,238 390,238 390,390" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<text x="570.0" y="230.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">AJAX JSON  /api/**</text>
+<polyline points="425,432 470,432" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<rect x="414.8" y="445.0" width="64.5" height="17" fill="#fff"/>
+<text x="447.0" y="456.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#111111">permitAll</text>
+<rect x="421.2" y="461.0" width="51.5" height="17" fill="#fff"/>
+<text x="447.0" y="472.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#111111">/api/**</text>
+<polyline points="320,476 320,590" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<rect x="323.0" y="527.0" width="116.5" height="17" fill="#fff"/>
+<text x="326.0" y="538.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111">sesión OAuth2User</text>
+<path d="M1255,937 V1033 A105.0,12 0 0 0 1465,1033 V937" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<ellipse cx="1360.0" cy="937" rx="105.0" ry="12" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<text x="1360.0" y="978.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«database»</text>
+<text x="1360.0" y="997.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">H2 en memoria</text>
+<text x="1360.0" y="1016.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">jdbc:h2:mem:testdb1</text>
+<polyline points="1357,792 1357,925" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<rect x="1360.0" y="893.5" width="33.0" height="17.5" fill="#fff"/>
+<text x="1363.0" y="905.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">JDBC</text>
+<rect x="1189.5" y="894.0" width="103.5" height="17" fill="#fff"/>
+<text x="1290.0" y="905.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="end" fill="#111111">ddl-auto=create</text>
+<rect x="215" y="950" width="620" height="80" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<text x="525.0" y="975.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«sistema externo»</text>
+<text x="525.0" y="994.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">GitHub OAuth2</text>
+<text x="525.0" y="1013.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">Authorization Code + API de perfil</text>
+<polyline points="215,450 185,450 185,990 215,990" fill="none" stroke="#111111" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<rect x="187.0" y="924.0" width="38.5" height="17" fill="#fff"/>
+<text x="190.0" y="935.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111">«use»</text>
+</svg>

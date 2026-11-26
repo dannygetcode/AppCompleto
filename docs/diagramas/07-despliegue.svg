@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="470" viewBox="0 0 1300 470">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L11,6 L1,11" fill="none" stroke="#111111" stroke-width="1.4"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1.5 L11,6 L1,10.5 Z" fill="#111111"/></marker>
+<marker id="hollow" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L15,8 L1,15 Z" fill="#fff" stroke="#111111" stroke-width="1.3"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#111111"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<path d="M30,90 L46,74 H376 V374 L360,390" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<path d="M360,90 L376,74" stroke="#111111" stroke-width="1.4"/>
+<rect x="30" y="90" width="330" height="300" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<text x="195.0" y="112.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«device»</text>
+<text x="195.0" y="131.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Equipo del usuario</text>
+<rect x="55" y="160" width="280" height="200" rx="0" fill="#fff" stroke="#111111" stroke-width="1.2"/>
+<text x="195.0" y="182.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«execution environment»</text>
+<text x="195.0" y="200.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Navegador web</text>
+<path d="M75,220 H299 L315,236 V274 H75 Z" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<path d="M299,220 V236 H315" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="195.0" y="241.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«artifact»</text>
+<text x="195.0" y="260.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">index.html</text>
+<path d="M75,290 H299 L315,306 V344 H75 Z" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<path d="M299,290 V306 H315" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="195.0" y="311.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«artifact»</text>
+<text x="195.0" y="330.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">bike.html, funciones.js</text>
+<path d="M480,60 L496,44 H966 V404 L950,420" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<path d="M950,60 L966,44" stroke="#111111" stroke-width="1.4"/>
+<rect x="480" y="60" width="470" height="360" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<text x="715.0" y="82.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«device»</text>
+<text x="715.0" y="101.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Servidor de aplicación</text>
+<rect x="505" y="130" width="420" height="265" rx="0" fill="#fff" stroke="#111111" stroke-width="1.2"/>
+<text x="715.0" y="152.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«execution environment»</text>
+<text x="715.0" y="170.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">JVM (Java 11)</text>
+<path d="M530,190 H884 L900,206 V270 H530 Z" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<path d="M884,190 V206 H900" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="715.0" y="215.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«artifact»</text>
+<text x="715.0" y="234.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">bike-0.0.1-SNAPSHOT.jar</text>
+<text x="715.0" y="253.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">Tomcat embebido en el puerto 81</text>
+<path d="M620,302 V373 A95.0,12 0 0 0 810,373 V302" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<ellipse cx="715.0" cy="302" rx="95.0" ry="12" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<text x="715.0" y="330.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«database»</text>
+<text x="715.0" y="349.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">H2</text>
+<text x="715.0" y="368.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">en memoria</text>
+<polyline points="715,270 715,290" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#open)"/>
+<path d="M1050,150 L1066,134 H1286 V284 L1270,300" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<path d="M1270,150 L1286,134" stroke="#111111" stroke-width="1.4"/>
+<rect x="1050" y="150" width="220" height="150" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<text x="1160.0" y="172.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«sistema externo»</text>
+<text x="1160.0" y="191.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">GitHub</text>
+<text x="1160.0" y="225.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">OAuth2 App</text>
+<text x="1160.0" y="245.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">API de perfil</text>
+<polyline points="360,250 480,250" fill="none" stroke="#111111" stroke-width="1.3"/>
+<text x="420.0" y="240.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">HTTP :81</text>
+<polyline points="950,230 1050,230" fill="none" stroke="#111111" stroke-width="1.3"/>
+<text x="1000.0" y="220.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">HTTPS</text>
+<polyline points="195,390 195,445 1160,445 1160,300" fill="none" stroke="#111111" stroke-width="1.3"/>
+<rect x="558.9" y="426.5" width="242.2" height="17.5" fill="#fff"/>
+<text x="680.0" y="438.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">HTTPS (redirección de autorización)</text>
+</svg>

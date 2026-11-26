@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="800" viewBox="0 0 1240 800">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L11,6 L1,11" fill="none" stroke="#111111" stroke-width="1.4"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1.5 L11,6 L1,10.5 Z" fill="#111111"/></marker>
+<marker id="hollow" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L15,8 L1,15 Z" fill="#fff" stroke="#111111" stroke-width="1.3"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#111111"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="40" y="50" width="260" height="110" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<text x="170.0" y="67.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«entity»</text>
+<text x="170.0" y="86.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Category</text>
+<polyline points="40,94 300,94" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="50.0" y="112.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- id : Integer</text>
+<text x="50.0" y="130.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- name : String</text>
+<text x="50.0" y="148.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- description : String</text>
+<rect x="490" y="50" width="260" height="146" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<text x="620.0" y="67.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«entity»</text>
+<text x="620.0" y="86.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Bike</text>
+<polyline points="490,94 750,94" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="500.0" y="112.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- id : Integer</text>
+<text x="500.0" y="130.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- name : String</text>
+<text x="500.0" y="148.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- brand : String</text>
+<text x="500.0" y="166.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- year : Integer</text>
+<text x="500.0" y="184.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- description : String</text>
+<rect x="940" y="50" width="260" height="92" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<text x="1070.0" y="67.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«entity»</text>
+<text x="1070.0" y="86.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Message</text>
+<polyline points="940,94 1200,94" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="950.0" y="112.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- idMessage : Integer</text>
+<text x="950.0" y="130.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- messageText : String</text>
+<rect x="40" y="440" width="260" height="110" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<text x="170.0" y="457.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«entity»</text>
+<text x="170.0" y="476.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Score</text>
+<polyline points="40,484 300,484" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="50.0" y="502.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- idScore : Integer</text>
+<text x="50.0" y="520.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- messageText : String</text>
+<text x="50.0" y="538.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- stars : Integer</text>
+<rect x="490" y="440" width="260" height="128" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<text x="620.0" y="457.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«entity»</text>
+<text x="620.0" y="476.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Reservation</text>
+<polyline points="490,484 750,484" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="500.0" y="502.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- idReservation : Integer</text>
+<text x="500.0" y="520.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- startDate : Date</text>
+<text x="500.0" y="538.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- devolutionDate : Date</text>
+<text x="500.0" y="556.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- status : String = "created"</text>
+<rect x="940" y="440" width="260" height="146" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<text x="1070.0" y="457.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«entity»</text>
+<text x="1070.0" y="476.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Client</text>
+<polyline points="940,484 1200,484" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="950.0" y="502.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- idClient : Integer</text>
+<text x="950.0" y="520.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- email : String</text>
+<text x="950.0" y="538.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- password : String</text>
+<text x="950.0" y="556.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- name : String</text>
+<text x="950.0" y="574.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- age : Integer</text>
+<rect x="40" y="640" width="260" height="128" rx="0" fill="#fff" stroke="#111111" stroke-width="1.4"/>
+<text x="170.0" y="657.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«entity»</text>
+<text x="170.0" y="676.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Admin</text>
+<polyline points="40,684 300,684" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="50.0" y="702.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- idAdmin : Integer</text>
+<text x="50.0" y="720.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- email : String</text>
+<text x="50.0" y="738.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- password : String</text>
+<text x="50.0" y="756.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">- name : String</text>
+<polyline points="300,110 490,110" fill="none" stroke="#111111" stroke-width="1.3"/>
+<text x="310.0" y="103.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">1</text>
+<text x="480.0" y="103.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="end" fill="#111111">0..*</text>
+<text x="395.0" y="128.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">clasifica</text>
+<polyline points="750,110 940,110" fill="none" stroke="#111111" stroke-width="1.3"/>
+<text x="760.0" y="103.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">1</text>
+<text x="930.0" y="103.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="end" fill="#111111">0..*</text>
+<text x="845.0" y="128.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">recibe</text>
+<polyline points="620,196 620,440" fill="none" stroke="#111111" stroke-width="1.3"/>
+<text x="628.0" y="216.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">1</text>
+<text x="628.0" y="430.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">0..*</text>
+<text x="628.0" y="320.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">se reserva en</text>
+<polyline points="1070,440 1070,142" fill="none" stroke="#111111" stroke-width="1.3"/>
+<text x="1078.0" y="430.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">1</text>
+<text x="1078.0" y="162.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">0..*</text>
+<text x="1078.0" y="300.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">escribe</text>
+<polyline points="940,500 750,500" fill="none" stroke="#111111" stroke-width="1.3"/>
+<text x="930.0" y="493.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="end" fill="#111111">1</text>
+<text x="760.0" y="493.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">0..*</text>
+<text x="845.0" y="518.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">realiza</text>
+<polyline points="490,500 300,500" fill="none" stroke="#111111" stroke-width="1.3" marker-start="url(#diamond)"/>
+<text x="470.0" y="520.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="end" fill="#111111">1</text>
+<text x="310.0" y="493.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">0..1</text>
+<text x="395.0" y="493.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">calificada con</text>
+<path d="M490,640 H1166 L1180,654 V758 H490 Z" fill="#fff" stroke="#111111" stroke-width="1.2"/>
+<path d="M1166,640 V654 H1180" fill="none" stroke="#111111" stroke-width="1.1"/>
+<text x="500.0" y="662.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">Getters y setters omitidos.</text>
+<text x="500.0" y="680.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">Las listas bikes, messages y reservations son los extremos 0..* de las asociaciones.</text>
+<text x="500.0" y="698.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">El rombo negro indica cascade = REMOVE: al borrar la reservación se borra su Score.</text>
+<text x="500.0" y="716.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">Admin no tiene relaciones ni endpoints en esta versión.</text>
+</svg>

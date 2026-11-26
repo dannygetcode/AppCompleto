@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1290" height="640" viewBox="0 0 1290 640">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L11,6 L1,11" fill="none" stroke="#111111" stroke-width="1.4"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1.5 L11,6 L1,10.5 Z" fill="#111111"/></marker>
+<marker id="hollow" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L15,8 L1,15 Z" fill="#fff" stroke="#111111" stroke-width="1.3"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#111111"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="20" width="360" height="225" rx="0" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<rect x="20" y="20" width="360" height="30" rx="0" fill="#F2F2F2" stroke="#555" stroke-width="1.2"/>
+<text x="30" y="40" font-family="'Liberation Serif','Times New Roman',serif" font-size="14.5" fill="#111111"><tspan font-weight="bold">1 · Petición HTTP</tspan><tspan font-style="italic"> (cliente)</tspan></text>
+<rect x="32" y="64" width="336" height="48" rx="0" fill="#FAFAFA" stroke="#BBBBBB" stroke-width="1"/>
+<text x="40.0" y="83.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">GET /api/Reservation/</text>
+<text x="40.0" y="100.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">    report-dates/2022-01-01/2022-12-31</text>
+<text x="32.0" y="136.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">Las dos fechas van en la ruta con el</text>
+<text x="32.0" y="154.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">formato yyyy-MM-dd. No hay cuerpo</text>
+<text x="32.0" y="172.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">en la petición.</text>
+<rect x="465" y="20" width="360" height="225" rx="0" fill="#fff" stroke="#1F3A5F" stroke-width="2.2"/>
+<rect x="465" y="20" width="360" height="30" rx="0" fill="#E8EEF6" stroke="#1F3A5F" stroke-width="2.2"/>
+<text x="475" y="40" font-family="'Liberation Serif','Times New Roman',serif" font-size="14.5" fill="#111111"><tspan font-weight="bold">2 · Controlador</tspan><tspan font-style="italic"> (presentación)</tspan></text>
+<rect x="477" y="64" width="336" height="82" rx="0" fill="#FAFAFA" stroke="#BBBBBB" stroke-width="1"/>
+<text x="485.0" y="83.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">@GetMapping(</text>
+<text x="485.0" y="100.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">  "/report-dates/{dateOne}/{dateTwo}")</text>
+<text x="485.0" y="117.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">getReservasTiempo(fechaInicial,</text>
+<text x="485.0" y="134.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">                  fechaFinal)</text>
+<text x="477.0" y="170.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">Recibe las fechas como String y</text>
+<text x="477.0" y="188.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">delega en ServiceReservation.</text>
+<rect x="910" y="20" width="360" height="225" rx="0" fill="#fff" stroke="#1F3A5F" stroke-width="2.2"/>
+<rect x="910" y="20" width="360" height="30" rx="0" fill="#E8EEF6" stroke="#1F3A5F" stroke-width="2.2"/>
+<text x="920" y="40" font-family="'Liberation Serif','Times New Roman',serif" font-size="14.5" fill="#111111"><tspan font-weight="bold">3 · Servicio</tspan><tspan font-style="italic"> (negocio)</tspan></text>
+<text x="924.0" y="80.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">✓ Convierte ambas fechas con</text>
+<text x="924.0" y="98.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">   SimpleDateFormat("yyyy-MM-dd")</text>
+<text x="924.0" y="116.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">✓ Si dateOne es anterior a dateTwo,</text>
+<text x="924.0" y="134.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">   consulta el repositorio</text>
+<text x="924.0" y="152.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">✓ Si no, devuelve una lista vacía</text>
+<text x="924.0" y="190.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111" font-style="italic">Con un formato inválido imprime la</text>
+<text x="924.0" y="208.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111" font-style="italic">excepción y la consulta queda vacía.</text>
+<rect x="910" y="330" width="360" height="225" rx="0" fill="#fff" stroke="#1F3A5F" stroke-width="2.2"/>
+<rect x="910" y="330" width="360" height="30" rx="0" fill="#E8EEF6" stroke="#1F3A5F" stroke-width="2.2"/>
+<text x="920" y="350" font-family="'Liberation Serif','Times New Roman',serif" font-size="14.5" fill="#111111"><tspan font-weight="bold">4 · Consulta derivada</tspan><tspan font-style="italic"> (Spring Data JPA)</tspan></text>
+<rect x="922" y="374" width="336" height="116" rx="0" fill="#FAFAFA" stroke="#BBBBBB" stroke-width="1"/>
+<text x="930.0" y="393.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">findAllByStartDateAfterAnd</text>
+<text x="930.0" y="410.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">    StartDateBefore(fechaUno, fechaDos)</text>
+<text x="930.0" y="427.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111"></text>
+<text x="930.0" y="444.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">select r.* from reservation r</text>
+<text x="930.0" y="461.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">where r.start_date &gt; ?</text>
+<text x="930.0" y="478.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">  and r.start_date &lt; ?</text>
+<text x="922.0" y="510.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111">Spring Data arma el SQL a partir del</text>
+<text x="922.0" y="528.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111">nombre del método; las fechas van</text>
+<text x="922.0" y="546.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111">como parámetros.</text>
+<rect x="465" y="330" width="360" height="225" rx="0" fill="#fff" stroke="#1F3A5F" stroke-width="2.2"/>
+<rect x="465" y="330" width="360" height="30" rx="0" fill="#E8EEF6" stroke="#1F3A5F" stroke-width="2.2"/>
+<text x="475" y="350" font-family="'Liberation Serif','Times New Roman',serif" font-size="14.5" fill="#111111"><tspan font-weight="bold">5 · Resultado</tspan><tspan font-style="italic"> (H2)</tspan></text>
+<text x="479.0" y="386.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="bold" text-anchor="start" fill="#111111">idReservation</text>
+<text x="605.0" y="386.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="bold" text-anchor="start" fill="#111111">startDate</text>
+<text x="715.0" y="386.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="bold" text-anchor="start" fill="#111111">status</text>
+<polyline points="477,393 813,393" fill="none" stroke="#111111" stroke-width="1"/>
+<text x="479.0" y="412.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111">1</text>
+<text x="605.0" y="412.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111">2022-03-10</text>
+<text x="715.0" y="412.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111">completed</text>
+<text x="479.0" y="432.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111">2</text>
+<text x="605.0" y="432.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111">2022-06-02</text>
+<text x="715.0" y="432.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111">cancelled</text>
+<text x="479.0" y="452.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111">3</text>
+<text x="605.0" y="452.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111">2022-09-15</text>
+<text x="715.0" y="452.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111">created</text>
+<polyline points="477,462 813,462" fill="none" stroke="#111111" stroke-width="1"/>
+<text x="479.0" y="486.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111">Filas de ejemplo. Hibernate las convierte</text>
+<text x="479.0" y="504.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111">en objetos Reservation con su Bike,</text>
+<text x="479.0" y="522.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111">su Client y su Score.</text>
+<rect x="20" y="330" width="360" height="225" rx="0" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<rect x="20" y="330" width="360" height="30" rx="0" fill="#F2F2F2" stroke="#555" stroke-width="1.2"/>
+<text x="30" y="350" font-family="'Liberation Serif','Times New Roman',serif" font-size="14.5" fill="#111111"><tspan font-weight="bold">6 · Respuesta</tspan><tspan font-style="italic"> (cliente)</tspan></text>
+<rect x="32" y="374" width="336" height="116" rx="0" fill="#FAFAFA" stroke="#BBBBBB" stroke-width="1"/>
+<text x="40.0" y="393.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">200 OK</text>
+<text x="40.0" y="410.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">[ { "idReservation": 1,</text>
+<text x="40.0" y="427.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">    "status": "completed",</text>
+<text x="40.0" y="444.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">    "bike": { ... },</text>
+<text x="40.0" y="461.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">    "client": { ... },</text>
+<text x="40.0" y="478.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">    "score": null }, ... ]</text>
+<text x="32.0" y="512.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111">@JsonIgnoreProperties corta las</text>
+<text x="32.0" y="530.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111">referencias cíclicas al serializar.</text>
+<polyline points="380,132.5 465,132.5" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#filled)"/>
+<polyline points="825,132.5 910,132.5" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#filled)"/>
+<polyline points="1090.0,245 1090.0,330" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#filled)"/>
+<text x="1098.0" y="293.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="start" fill="#111111" font-style="italic">fechaUno, fechaDos (Date)</text>
+<polyline points="910,442.5 825,442.5" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#filled)"/>
+<polyline points="465,442.5 380,442.5" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#filled)"/>
+<text x="423.0" y="434.5" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#111111" font-style="italic">JSON</text>
+<text x="645.0" y="600.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#444" font-style="italic">El mismo recorrido aplica a report-status (findAllByStatus) y a report-clients (consulta JPQL con GROUP BY).</text>
+<text x="645.0" y="625.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#444">Borde azul grueso: servidor Spring Boot · Borde gris: cliente · Flecha continua: flujo de la petición</text>
+</svg>
